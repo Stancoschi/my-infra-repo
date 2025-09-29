@@ -1,6 +1,6 @@
 # Database configuration
-DB_HOST=localhost
+DB_HOST=192.168.1.100
 DB_PORT=5432
-DB_USER=myuser
-DB_PASSWORD=mypassword
-DB_NAME=mydatabase
+DB_USER=admin
+DB_PASSWORD=SecurePass123
+DB_NAME=prod_database
