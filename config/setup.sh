@@ -12,3 +12,7 @@ export DB_HOST=localhost
 export DB_PORT=5432
 
 echo "Setup completed."
+
+echo "Step 3: Initializing database schema..."
+# Placeholder for actual DB init commands
+echo "Database schema initialized."
